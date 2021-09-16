@@ -1,7 +1,7 @@
 This wiki is open for everyone to edit, so feel free!
 
 ## Main and Aux MCU Changelogs
-* [Main MCU changelog](https://github.com/mooltipass/minible/blob/master/source_code/main_mcu/src/platform_defines.h#L216)
+* [Main MCU changelog](https://github.com/mooltipass/minible/blob/master/source_code/main_mcu/src/platform_defines.h#L28)
 * [Aux MCU changelog](https://github.com/mooltipass/minible/blob/master/source_code/aux_mcu/src/platform_defines.h#L14)
 
 ## FIDO2 Related Topics
