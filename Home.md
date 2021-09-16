@@ -1,5 +1,9 @@
 This wiki is open for everyone to edit, so feel free!
 
+## Main and Aux MCU changelogs
+* [Main MCU changelog](https://github.com/mooltipass/minible/blob/master/source_code/main_mcu/src/platform_defines.h#L216)
+* [Aux MCU changelog](https://github.com/mooltipass/minible/blob/master/source_code/aux_mcu/src/platform_defines.h#L14)
+
 ## FIDO2 Related Topics
 * [FIDO2 Site Compatibility Chart](https://github.com/mooltipass/minible/wiki/FIDO2-Site-Compatibility-Chart)
 * [Overview of Linux FIDO/U2F options (pam-u2f, openssh sk, LUKS)](https://wiki.archlinux.org/title/Universal_2nd_Factor)
