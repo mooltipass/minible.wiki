@@ -1,6 +1,6 @@
 This wiki is open for everyone to edit, so feel free!
 
-## Main and Aux MCU Changelogs, User Manual
+## User Manual, Main and Aux MCU Changelogs
 * [Mooltipass Mini BLE User Manual](https://raw.githubusercontent.com/mooltipass/minible/master/MooltipassMiniBLEUserManual.pdf)
 * [Main MCU changelog](https://github.com/mooltipass/minible/blob/master/source_code/main_mcu/src/platform_defines.h#L28)
 * [Aux MCU changelog](https://github.com/mooltipass/minible/blob/master/source_code/aux_mcu/src/platform_defines.h#L14)
