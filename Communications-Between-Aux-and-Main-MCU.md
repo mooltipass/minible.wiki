@@ -17,16 +17,16 @@ from main MCU:
 | Message Type | Payload Length    | Payload       | Not used           | Not used            |
   
 **Message Type:**  
-- 0x0000: [Message to/from USB](protocol)  
+- 0x0000: [Message to/from USB](https://github.com/mooltipass/minible/wiki/Mooltipass-Protocol)  
 - 0x0001: Message to/from Bluetooth  
-- 0x0002: [Message to/from Aux MCU Bootloader](aux_bootloader_protocol)  
-- 0x0003: [Platform Details Message Request/Answer from/to Main MCU](aux_platform_spec_message)    
-- 0x0004: [Command from Main MCU](main_to_aux_mcu_commands)  
-- 0x0005: [Event from Aux MCU](aux_mcu_event_messages)  
+- 0x0002: [Message to/from Aux MCU Bootloader](https://github.com/mooltipass/minible/wiki/Messages-for-Aux-MCU-Firmware-Upgrade)  
+- 0x0003: [Platform Details Message Request/Answer from/to Main MCU](https://github.com/mooltipass/minible/wiki/Platform-Details-Message-Request-Answer-from-to-Main-MCU)    
+- 0x0004: [Command from Main MCU](https://github.com/mooltipass/minible/wiki/Main-MCU-to-Aux-MCU-Commands)  
+- 0x0005: [Event from Aux MCU](https://github.com/mooltipass/minible/wiki/Aux-MCU-to-Main-MCU-Events)  
 - 0x0006: [NiMH Charge Status Message Request/Answer from/to Main MCU](nimh_charge_message)  
 - 0x0007: [Ping Request with Information from Main MCU](ping_with_info_message)  
-- 0x0008: [Keyboard typing message](keyboard_typing_message)  
-- 0x0009: [FIDO2 messages](FIDO2_messages.md)
+- 0x0008: [Keyboard typing message](https://github.com/mooltipass/minible/wiki/Keyboard-Typing-Message)  
+- 0x0009: [FIDO2 messages](https://github.com/mooltipass/minible/wiki/FIDO2-Aux-Main-Messages)
 
 **From Main MCU: Payload Length Field**  
 Total payload length.  
