@@ -9,7 +9,7 @@ Here is a quick overview of how the update process works:
   
 ## Message Structure & Commands
 
-The messages used are a subset of [Aux Mcu <-> Serial Link Specification](aux_main_mcu_protocol.md), where the message type is __0x0002__. The sub-messages described below are therefore embedded starting at byte 4 of the message format shown in the previous link.
+The messages used are a subset of [Aux Mcu <-> Serial Link Specification](https://github.com/mooltipass/minible/wiki/Communications-Between-Aux-and-Main-MCU), where the message type is __0x0002__. The sub-messages described below are therefore embedded starting at byte 4 of the message format shown in the previous link.
 
 #### Enter Programming Command (0x0000)
 
