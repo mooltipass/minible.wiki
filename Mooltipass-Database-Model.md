@@ -72,6 +72,8 @@ By setting bit 5 to 0 and the "matching" bit one page later to 1, this allows us
 | 522->525 | (first node) total payload size | out of bounds |
 | 526->527 | reserved (2B) | out of bounds |
 
+Data nodes are used for both data and notes storage. They are just 2 different linked lists (first linked list is for data, second is for notes).
+
 **Child Node (528B)**
 
 | bytes | description |
@@ -88,11 +90,19 @@ By setting bit 5 to 0 and the "matching" bit one page later to 1, this allows us
 | 260->261 | key pressed after login typing (2B) |
 | 262->263 | key press after password typing (2B) |
 | 264->265 | same as flags, but with bit 5 set to 1 |
-| 266 | reserved |
+| 266 | no password flag (1B) |
 | 267->269 | CTR value (3B) |
 | 270->397 | encrypted password (128B) |
 | 398->399 | password terminating 0 |
-| 400->527 | TBD |
+| 400->463 | TOTP encrypted secret (64B) |
+| 464->465 | Length of TOTPsecret (2B) |
+| 466 | TOTP time step |
+| 467 | TOTP SHA version |
+| 468 | TOTP number of digits |
+| 469->471 | TOTP CTR value (3B) |
+| 472 | TOTP reserved #1 |
+| 473 | TOTP reserved #2 |
+| 474->527 | TBD |
 
 **For Information: Previous DB Child Node (132B)**
 
@@ -118,11 +128,15 @@ Compared to our previous device, the number of favorites has been reduced to 10 
 
 | bytes | description |
 |:-----|:------------|
-| 0->1 | credential start address |
-| 2->33 | 16 data start addresses |
+| 0->19 | 10 credential start address |
+| 20->33 | 7 data start addresses |
 | 34->35 | security preferences |
 | 36->37 | language id |
-| 38->52 | reserved (15B) |
+| 38->39 | layout id |
+| 40->41 | bluetooth layout id |
+| 42->43 | number of languages known |
+| 44->45 | number of layouts known |
+| 46->52 | reserved (7B) |
 | 53->55 | current CTR |
 | 56->59 | credential change number |
 | 60->63 | data change number |
