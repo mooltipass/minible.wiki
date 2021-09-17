@@ -46,7 +46,7 @@ By setting bit 5 to 0 and the "matching" bit one page later to 1, this allows us
 
 ## [](#header-2) Nodes
 
-**Parent Node (264B)**
+**Data Parent Node (264B)**
 
 | bytes | description | on the previous mini DB model |
 |:------|:------------|-------------------------------|
@@ -57,6 +57,18 @@ By setting bit 5 to 0 and the "matching" bit one page later to 1, this allows us
 | 8->259 | service name (252B) | 8->128 service, 129->131 ctr |
 | 260->260 | reserved (1B) | out of bounds |
 | 261->263 | CTR value for data child (3B) | out of bounds |
+
+**Credential Parent Node (264B)**
+
+| bytes | description | on the previous mini DB model |
+|:------|:------------|-------------------------------|
+| 0->1 | flags (2B) | same |
+| 2->3 | previous parent address (2B) | same |
+| 4->5 | next parent address (2B) | same |
+| 6->7 | first child address (2B) | same |
+| 8->259 | service name (252B) | 8->128 service, 129->131 ctr |
+| 260->261 | last child node used addr | out of bounds |
+| 262->263 | reserved (2B) | out of bounds |
 
 **Data Node (528B)**
 
