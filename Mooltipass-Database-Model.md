@@ -14,7 +14,7 @@ This page details the database model for the new Mooltipass Mini.
 | 7->6 | user ID LSbs (2b) | reserved |
 | 5 | flags not valid bit: 0b0 | reserved |
 | 4 | data parent: prev gen flag | reserved |
-| 3->0 | data parent: credential category bitfield | not used |
+| 3->0 | cred parent: credential category bitfield | not used |
 
 **Child Node**
 
