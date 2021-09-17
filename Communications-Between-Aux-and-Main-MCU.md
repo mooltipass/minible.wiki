@@ -18,7 +18,7 @@ from main MCU:
   
 **Message Type:**  
 - 0x0000: [Message to/from USB](https://github.com/mooltipass/minible/wiki/Mooltipass-Protocol)  
-- 0x0001: Message to/from Bluetooth  
+- 0x0001: [Message to/from Bluetooth](https://github.com/mooltipass/minible/wiki/Mooltipass-Protocol)  
 - 0x0002: [Message to/from Aux MCU Bootloader](https://github.com/mooltipass/minible/wiki/Messages-for-Aux-MCU-Firmware-Upgrade)  
 - 0x0003: [Platform Details Message Request/Answer from/to Main MCU](https://github.com/mooltipass/minible/wiki/Platform-Details-Message-Request-Answer-from-to-Main-MCU)    
 - 0x0004: [Command from Main MCU](https://github.com/mooltipass/minible/wiki/Main-MCU-to-Aux-MCU-Commands)  
