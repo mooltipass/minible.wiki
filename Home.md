@@ -1,20 +1,5 @@
 This wiki is open for everyone to edit, so feel free!
 
-## Technical Documentation
-* [High Level Device Overview](https://github.com/mooltipass/minible/wiki/High-Level-Device-Overview)
-* [USB HID Protocol](https://github.com/mooltipass/minible/wiki/USB-HID-Protocol)
-* [Aux-Main MCU Protocol](https://github.com/mooltipass/minible/wiki/Communications-Between-Aux-and-Main-MCU)
-* [Mooltipass Protocol](https://github.com/mooltipass/minible/wiki/Mooltipass-Protocol)
-* [Mooltipass Graphics Bundle Composition](https://github.com/mooltipass/minible/wiki/Mooltipass-Graphics-Bundle-Composition)
-* [Unicode Support and Keyboard Layouts](https://github.com/mooltipass/minible/wiki/Unicode-Support-and-Keyboard-Layouts)
-* [Messages for Aux MCU Firmware Upgrade](https://github.com/mooltipass/minible/wiki/Messages-for-Aux-MCU-Firmware-Upgrade)
-* [Mooltipass Database Model](https://github.com/mooltipass/minible/wiki/Mooltipass-Database-Model)
-
-
-## User Manual, Main and Aux MCU Changelogs
-* [Mooltipass Mini BLE User Manual](https://raw.githubusercontent.com/mooltipass/minible/master/MooltipassMiniBLEUserManual.pdf)
-* [Main MCU changelog](https://github.com/mooltipass/minible/blob/master/source_code/main_mcu/src/platform_defines.h#L28)
-* [Aux MCU changelog](https://github.com/mooltipass/minible/blob/master/source_code/aux_mcu/src/platform_defines.h#L14)
 
 ## FIDO2 Related Topics
 * [FIDO2 Site Compatibility Chart](https://github.com/mooltipass/minible/wiki/FIDO2-Site-Compatibility-Chart)
@@ -24,3 +9,26 @@ This wiki is open for everyone to edit, so feel free!
 * [Using OpenSSH FIDO/U2F security keys on Linux](https://www.stavros.io/posts/u2f-fido2-with-ssh/)
 * [Using FIDO2 for SSH Git operations](https://github.blog/2021-05-10-security-keys-supported-ssh-git-operations/)
 * [Using FIDO2 with Active Directory](https://docs.microsoft.com/en-us/azure/active-directory/authentication/concept-authentication-passwordless#fido2-security-keys)
+
+
+## Device Emulator Related Topics
+* [Working on the main MCU firmware with our emulator](https://github.com/mooltipass/minible/wiki/Developing-Without-a-Device)
+* [Using the emulator to add languages to the Mini BLE](https://github.com/mooltipass/minible/wiki/Using-our-emulator-to-add-languages-to-the-Mini-BLE)
+
+
+## User Manual, Main and Aux MCU Changelogs
+* [Mooltipass Mini BLE User Manual](https://raw.githubusercontent.com/mooltipass/minible/master/MooltipassMiniBLEUserManual.pdf)
+* [Guide to updating the Mini BLE](https://mooltipass.github.io/minible/updating_your_device)
+* [Main MCU changelog](https://github.com/mooltipass/minible/blob/master/source_code/main_mcu/src/platform_defines.h#L28)
+* [Aux MCU changelog](https://github.com/mooltipass/minible/blob/master/source_code/aux_mcu/src/platform_defines.h#L14)
+
+
+## Technical Documentation
+* [High Level Device Overview](https://github.com/mooltipass/minible/wiki/High-Level-Device-Overview)
+* [USB HID Protocol](https://github.com/mooltipass/minible/wiki/USB-HID-Protocol)
+* [Aux-Main MCU Protocol](https://github.com/mooltipass/minible/wiki/Communications-Between-Aux-and-Main-MCU)
+* [Mooltipass Protocol](https://github.com/mooltipass/minible/wiki/Mooltipass-Protocol)
+* [Mooltipass Graphics Bundle Composition](https://github.com/mooltipass/minible/wiki/Mooltipass-Graphics-Bundle-Composition)
+* [Unicode Support and Keyboard Layouts](https://github.com/mooltipass/minible/wiki/Unicode-Support-and-Keyboard-Layouts)
+* [Messages for Aux MCU Firmware Upgrade](https://github.com/mooltipass/minible/wiki/Messages-for-Aux-MCU-Firmware-Upgrade)
+* [Mooltipass Database Model](https://github.com/mooltipass/minible/wiki/Mooltipass-Database-Model)
