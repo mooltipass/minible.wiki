@@ -36,7 +36,7 @@ Close both emulator windows, start the compilation step again and ta-da!
 ### [](#header-3)Step 5 : Emulator Control & Mooltipass Team Ground Rules  
 
 You may use the keyboard arrow keys to control the emulator, or use your mouse with its scroll wheel.  
-We can't wait to collaborate with you! Do not forget to have a look at the [Mooltipass Team Ground Rules](https://mooltipass.github.io/minible/coding_rules)  
+We can't wait to collaborate with you! Do not forget to have a look at the [Mooltipass Team Ground Rules](https://github.com/mooltipass/minible/wiki/Mooltipass-Team-Ground-Rules)  
   
   
 ## [](#header-2)Ubuntu  
@@ -74,5 +74,5 @@ Close both emulator windows and type the following command:
 ### [](#header-3)Step 4 : Emulator Control & Mooltipass Team Ground Rules  
 
 You may use the keyboard arrow keys to control the emulator, or use your mouse with its scroll wheel.  
-We can't wait to collaborate with you! Do not forget to have a look at the [Mooltipass Team Ground Rules](https://mooltipass.github.io/minible/coding_rules)  
+We can't wait to collaborate with you! Do not forget to have a look at the [Mooltipass Team Ground Rules](https://github.com/mooltipass/minible/wiki/Mooltipass-Team-Ground-Rules)  
 
