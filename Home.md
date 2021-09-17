@@ -9,7 +9,6 @@ This wiki is open for everyone to edit, so feel free!
 * [Unicode Support and Keyboard Layouts](https://github.com/mooltipass/minible/wiki/Unicode-Support-and-Keyboard-Layouts)
 * [Messages for Aux MCU Firmware Upgrade](https://github.com/mooltipass/minible/wiki/Messages-for-Aux-MCU-Firmware-Upgrade)
 * [Mooltipass Database Model](https://github.com/mooltipass/minible/wiki/Mooltipass-Database-Model)
-* [Device Permissions and Modes](https://github.com/mooltipass/minible/wiki/Device-Permissions-and-Modes)
 
 
 ## User Manual, Main and Aux MCU Changelogs
