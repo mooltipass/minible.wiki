@@ -1,5 +1,5 @@
 ## [](#header-2)The New Mooltipass Device
-![](https://github.com/mooltipass/minible/blob/gh-pages/images/minible_highlevel.png?raw=true)
+![](https://raw.githubusercontent.com/mooltipass/minible/master/wiki/images/minible_highlevel.png)
 Contrary to all our previous Mooltipass devices, our new platform uses 2 microcontrollers: a MCU considered as secure and a standard one. In practice, they are MCUs from the same family.    
 This design decision was made for several reasons:  
 - reduce the attack surface by only having a serial link exposed to the outside word
