@@ -57,9 +57,9 @@ See FIDO2 specification for definition of the values that are not explicitly def
 
 **From AUX MCU:**
 
-| byte 8 - 259 | byte 260 - 323 | byte 324           | byte 325 - 389 | byte 390 - 454 | byte 455 - 486   |
-|:-------------|:---------------|-------------------:|----------------|:--------------:|------------------|
-| RPID         | User Handle    | User handle length | User name      | Display name   | Client Data Hash |
+| byte 8 - 259 | byte 260 - 323 | byte 324           | byte 325 - 389 | byte 390 - 454 | byte 455 - 486   | byte 487  |
+|:-------------|:---------------|-------------------:|----------------|:---------------|:-----------------|:----------|
+| RPID         | User Handle    | User handle length | User name      | Display name   | Client Data Hash | Key Type  |
 
 **RPID**
 
@@ -81,6 +81,13 @@ The length of the user handle.
 
 [Client data hash](https://www.w3.org/TR/webauthn/#collectedclientdata-hash-of-the-serialized-client-data)
 
+**Key Type**
+
+| Value  | Description                                |
+|:-------|:-------------------------------------------|
+| 0x00   | ES256 (ECDSA over NIST P-256 with SHA-256) |
+| 0x01   | EdDSA (Curve25519 with SHA-512)            |
+
 ## FIDO2 Make Credential Response
 
 This message is sent as a response to request by the AUX MCU to make credential for a FIDO2 credential.
@@ -92,9 +99,9 @@ See FIDO2 specification for definition of the values that are not explicitly def
 |:---------------|:--------------|:---------------------|:---------------|:-----------------------|
 | Credential ID  | RPID Hash     | Count (in BE format) | Flags          | Public key x component |
 
-| byte 96 - 127          | byte 128 - 191   | byte 192 - 207 | byte 208 - 211       | byte 212   |
-|:-----------------------|------------------|:---------------|:---------------------|:-----------|
-| Public key y component | Attest signature | AAGUID         | Credential ID length | Error code |
+| byte 96 - 127          | byte 128 - 191   | byte 192 - 207 | byte 208 - 211       | byte 212   | byte 213   |
+|:-----------------------|------------------|:---------------|:---------------------|:-----------|:-----------|
+| Public key y component | Attest signature | AAGUID         | Credential ID length | Key Type   | Error code |
 
 **Credental ID**
 
@@ -127,6 +134,13 @@ SHA256 hash of the RPID
 **Credential ID length**
 
 [Credential ID length](https://www.w3.org/TR/webauthn/#credentialidlength)
+
+**Key Type**
+
+| Value  | Description                                |
+|:-------|:-------------------------------------------|
+| 0x00   | ES256 (ECDSA over NIST P-256 with SHA-256) |
+| 0x01   | EdDSA (Curve25519 with SHA-512)            |
 
 **Error code:**
 
@@ -198,9 +212,9 @@ See FIDO2 specification for definition of the values that are not explicitly def
 |:---------------|:-------------|:-------------------|:--------------|:---------------------|:---------------|
 | Credential ID  | User Handle  | User Handle Length | RPID Hash     | Count (in BE format) | Flags          |
 
-| byte 129 - 192   | byte 193 - 208 | byte 209   |
-|:-----------------|:---------------|:-----------|
-| Attest signature | AAGUID         | Error code |
+| byte 129 - 192   | byte 193 - 208 | byte 209 | byte 210   |
+|:-----------------|:---------------|:---------|:-----------|
+| Attest signature | AAGUID         | Key Type | Error code |
 
 **Credental ID**
 
@@ -233,6 +247,13 @@ SHA256 hash of the RPID
 **AAGUID**
 
 [AAGUID](https://www.w3.org/TR/webauthn/#aaguid)
+
+**Key Type**
+
+| Value  | Description                                |
+|:-------|:-------------------------------------------|
+| 0x00   | ES256 (ECDSA over NIST P-256 with SHA-256) |
+| 0x01   | EdDSA (Curve25519 with SHA-512)            |
 
 **Error code:**
 
