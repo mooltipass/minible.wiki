@@ -10,6 +10,7 @@ This wiki is open for everyone to edit, so feel free!
 * [Using OpenSSH FIDO/U2F security keys on Linux](https://www.stavros.io/posts/u2f-fido2-with-ssh/)
 * [Using FIDO2 for SSH Git operations](https://github.blog/2021-05-10-security-keys-supported-ssh-git-operations/)
 * [Using FIDO2 with Active Directory](https://docs.microsoft.com/en-us/azure/active-directory/authentication/concept-authentication-passwordless#fido2-security-keys)
+* [WebAuthn/FIDO —Series Content Page](https://medium.com/webauthnworks/webauthn-fido-series-content-page-4f9a187aa588)
 
 
 ## Device Emulator Related Topics
