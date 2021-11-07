@@ -11,6 +11,7 @@ This wiki is open for everyone to edit, so feel free!
 * [Using FIDO2 for SSH Git operations](https://github.blog/2021-05-10-security-keys-supported-ssh-git-operations/)
 * [Using FIDO2 with Active Directory](https://docs.microsoft.com/en-us/azure/active-directory/authentication/concept-authentication-passwordless#fido2-security-keys)
 * [WebAuthn/FIDO —Series Content Page](https://medium.com/webauthnworks/webauthn-fido-series-content-page-4f9a187aa588)
+* [A curated list of awesome WebAuthn/FIDO2 resources](https://github.com/herrjemand/awesome-webauthn)
 
 
 ## Device Emulator Related Topics
