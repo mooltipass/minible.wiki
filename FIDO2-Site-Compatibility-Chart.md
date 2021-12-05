@@ -9,6 +9,7 @@ google.com | :x: |  :x: | Google currently only supports U2F
 yahoo.com | :heavy_check_mark: |  :x: | Yahoo rejects self-signed certificates
 cloudflare.com | :heavy_check_mark: |  :heavy_check_mark: |
 twitter.com | :heavy_check_mark: |  :heavy_check_mark: |
+Gate.io | :heavy_check_mark: |  :x: | Gate.io rejects self-signed certificates
 
 ## [](#header-2)FIDO2 Test Sites
 
