@@ -1090,6 +1090,63 @@ Device Answer:
 
 
 
+0x003F: Wake Up Device
+----------------------------
+
+From the PC: 
+
+| byte 0-1 | byte 2-3                |
+|:---------|:------------------------|
+| 0x003F   | 0                       |
+
+Device Answer:
+
+| byte 0-1 | byte 2-3                    | byte 4                          |
+|:---------|:----------------------------|:--------------------------------|
+| 0x003F   | 1 | 0x01 (success) |
+
+
+
+0x0040: Set BLE Name
+------------------------
+
+From the PC: 
+
+| byte 0-1 | byte 2-3                | byte 3-X                |
+|:---------|:------------------------|:------------------------|
+| 0x0040   | 23 | 0 terminated char name (22 chars max)  |
+
+Device Answer:
+
+| byte 0-1 | byte 2-3                    | byte 4                          |
+|:---------|:----------------------------|:--------------------------------|
+| 0x0040   | 1 | 0x01 (success) |
+
+
+
+0x0041: Get TOTP Code
+----------------------
+
+From the PC: 
+
+| bytes  | value  |
+|:-------|:-------|
+| 0->1   | 0x0041 |
+| 2->3   | depends on message contents |
+| 4->5   | index to the service (0) |
+| 6->7   | index to the login |
+| 8->xxx | all above fields concatenated |
+
+Device Answer:
+
+| bytes  | value  |
+|:-------|:-------|
+| 0->1   | 0x0041 |
+| 2->3   | 0 for fail, otherwise depends on message contents |
+| 12->xxx | 0 terminated TOTP code |
+
+
+
 ## [](#header-2) Memory Management Commands
 
 If any of the commands below are sent when the device isn't in memory management mode, the reply will be a single 0x00 byte.
