@@ -1147,6 +1147,23 @@ Device Answer:
 
 
 
+0x0042: Get BLE Name
+------------------------
+
+From the PC: 
+
+| byte 0-1 | byte 2-3                | byte 3-X                |
+|:---------|:------------------------|:------------------------|
+| 0x0042   | 0                       |
+
+Device Answer:
+
+| byte 0-1 | byte 2-3                    | byte 4                          |
+|:---------|:----------------------------|:--------------------------------|
+| 0x0042| 23 | 0 terminated char name (22 chars max)  |
+
+
+
 ## [](#header-2) Memory Management Commands
 
 If any of the commands below are sent when the device isn't in memory management mode, the reply will be a single 0x00 byte.
