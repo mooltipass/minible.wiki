@@ -8,3 +8,4 @@
 #008 Contact Support                        : AUX MCU: too many cb timers requested  
 #009 Contact Support                        : AUX ADC time-out  
 #010 Contact Support                        : MAIN ADC time-out  
+#011 Contact Support                        : Accelerometer watchdog fired  
