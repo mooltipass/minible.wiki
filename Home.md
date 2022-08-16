@@ -35,3 +35,4 @@ This wiki is open for everyone to edit, so feel free!
 * [Unicode Support and Keyboard Layouts](https://github.com/mooltipass/minible/wiki/Unicode-Support-and-Keyboard-Layouts)
 * [Messages for Aux MCU Firmware Upgrade](https://github.com/mooltipass/minible/wiki/Messages-for-Aux-MCU-Firmware-Upgrade)
 * [Mooltipass Database Model](https://github.com/mooltipass/minible/wiki/Mooltipass-Database-Model)
+* [#00X Error Codes](https://github.com/mooltipass/minible/wiki/%2300x-Error-Codes)
