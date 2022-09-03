@@ -76,3 +76,60 @@ Close both emulator windows and type the following command:
 You may use the keyboard arrow keys to control the emulator, or use your mouse with its scroll wheel.  
 We can't wait to collaborate with you! Do not forget to have a look at the [Mooltipass Team Ground Rules](https://github.com/mooltipass/minible/wiki/Mooltipass-Team-Ground-Rules)  
 
+## [](#header-2)MacOS  
+Getting up and running on MacOS is very similar to the Linux process but with some crucial differences
+
+### [](#header-3)Step 1: Downloading the Mini BLE Repository  
+First install git:  
+`brew install git`  
+Then clone our repository:  
+`git clone https://github.com/mooltipass/minible`  
+Initialize all its submodules:  
+`cd minible`  
+`git submodule update --init --recursive`  
+
+### [](#header-3)Step 2: Compiling the Emulator  
+Install all prerequisites:  
+`brew install gcc qt@5 make`  
+Brew doesn't install GNU tools under path so you need to make sure they're available to you:  
+```
+$ gcc --version
+gcc (Homebrew GCC 12.2.0) 12.2.0
+...
+
+$ g++ --version
+g++ (Homebrew GCC 12.2.0) 12.2.0
+...
+
+$ make --version
+GNU Make 3.81
+...
+```  
+Ensure QT5 libraries are available:  
+Follow instructions shown by `brew info qt@5`  
+Replace `—-gc-sections` with `-dead_strip` in Makefile.emu:  
+`sed -i -e 's/--gc-sections/-dead_strip/g' ./Makefile.emu`  
+Create a folder that the emulator can fetch the bundle from:  
+`sudo mkdir -p /usr/local/minible/share/misc`  
+Compile the emulator:  
+`cd source_code/main_mcu/`  
+`make DESTDIR=/usr/local PREFIX=/minible -f Makefile.emu`  
+Then finally launch it:  
+`./build/minible`  
+
+### [](#header-3)Step 3 : Providing Missing Bundle  
+
+![](https://raw.githubusercontent.com/mooltipass/minible/master/wiki/images/emulator_tuto/3_missing_bundle_ubuntu.PNG)  
+  
+If all went well during the compilation, you should see the two emulator windows above appear, with the emulator asking for a bundle file.    
+Close both emulator windows and type the following command:  
+`sudo cp emu_assets/miniblebundle.img /usr/local/minible/share/misc/`  
+  
+![](https://raw.githubusercontent.com/mooltipass/minible/master/wiki/images/emulator_tuto/4_emulator_working_ubuntu.PNG)
+
+
+### [](#header-3)Step 4 : Emulator Control & Mooltipass Team Ground Rules  
+
+You may use the keyboard arrow keys to control the emulator, or use your mouse with its scroll wheel.  
+We can't wait to collaborate with you! Do not forget to have a look at the [Mooltipass Team Ground Rules](https://github.com/mooltipass/minible/wiki/Mooltipass-Team-Ground-Rules)  
+
