@@ -1,6 +1,6 @@
 # Runbook Target:
 
-Mooltipass Mini BLE (delivered September 23rd 2022)
+Mooltipass Mini BLE
 
 # Runbook Resources:
 
