@@ -1,6 +1,6 @@
 Users may vote on the features they'd like to see implemented by simply giving a "thumbs up" on [any feature request in our github issues.](https://github.com/mooltipass/minible/issues).  
 This allows the development team to implement first the features requested by most users.  
-On November 5th 2022, these are the most requested features
+On November 5th 2022, these were the most requested features:
  - 8x [TOTP Password](https://github.com/mooltipass/minible/issues/332)
  - 8x [Provide option to make battery charging optional when plugging the MiniBLE into a host](https://github.com/mooltipass/minible/issues/321)
  - 8x [On device GPG email signing](https://github.com/mooltipass/minible/issues/227)
