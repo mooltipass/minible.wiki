@@ -1,12 +1,13 @@
 This wiki is open for everyone to edit, so feel free!
 
 
-## User Manual, Main and Aux MCU Changelogs
+## User Manual, Main/Aux MCU Changelogs, Wishlist
 * [Mooltipass Mini BLE User Manual](https://raw.githubusercontent.com/mooltipass/minible/master/MooltipassMiniBLEUserManual.pdf)
 * [Moolticute Runbook for Windows](https://github.com/mooltipass/minible/wiki/Windows-Runbook)
 * [Guide to updating the Mini BLE](https://mooltipass.github.io/minible/updating_your_device)
 * [Main MCU changelog](https://github.com/mooltipass/minible/blob/master/source_code/main_mcu/src/platform_defines.h#L28)
 * [Aux MCU changelog](https://github.com/mooltipass/minible/blob/master/source_code/aux_mcu/src/platform_defines.h#L14)
+* [Most requested features](https://github.com/mooltipass/minible/wiki/Most-Requested-Features)
 
 
 ## Technical Documentation
