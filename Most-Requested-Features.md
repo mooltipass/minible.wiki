@@ -1,5 +1,6 @@
-Users may vote on the features they'd like to see implemented by simply giving a "thumbs up" on [any feature request in our github issues.](https://github.com/mooltipass/minible/issues).  
-This allows the development team to implement first the features requested by most users.  
+Users may vote on the features they'd like to see implemented by simply giving a "thumbs up" on [any feature request in our github issues](https://github.com/mooltipass/minible/issues). This allows the development team to implement first the features requested by most users.
+See https://github.com/mooltipass/minible/issues?q=is%3Aissue+is%3Aopen+sort%3Areactions-%2B1-desc for the full list of issues, sorted by the amount of "thumbs up" on the issue.
+
 On February 24th 2023, these were the most requested features:
 
  - 15x [Provide option to make battery charging optional when plugging the MiniBLE into a host](https://github.com/mooltipass/minible/issues/321)
