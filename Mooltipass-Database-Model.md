@@ -66,7 +66,8 @@ By setting bit 5 to 0 and the "matching" bit one page later to 1, this allows us
 | 2->3 | previous parent address (2B) | same |
 | 4->5 | next parent address (2B) | same |
 | 6->7 | first child address (2B) | same |
-| 8->259 | service name (252B) | 8->128 service, 129->131 ctr |
+| 8->209 | service name (202B) | 8->128 service, 129->131 ctr |
+| 210->259 | concatenated TLDs | out of bounds |
 | 260->261 | last child node used addr | out of bounds |
 | 262->263 | reserved (2B) | out of bounds |
 
