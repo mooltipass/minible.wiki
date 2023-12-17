@@ -325,6 +325,8 @@ Device Answer:
 0x0011: Get Status
 ------------------
 
+**NOTE** The Minible will automatically send a Get Status response whenever its state changes, such as when entering memory management mode.
+
 From the PC: 
 
 | byte 0-1 | byte 2-X     |
