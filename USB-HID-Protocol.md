@@ -1,5 +1,6 @@
-To accomodate its new features, the new Mooltipass Mini uses a new protocol implemented on top of 64 bytes HID packets. It is **not** compatible with previous protocols.   
-All communications are initiated by the computer.  
+To accommodate its new features, the new Mooltipass Mini uses a new protocol implemented on top of 64 bytes HID packets. It is **not** compatible with previous protocols.   
+
+All communications are initiated by the computer, however the Minible will send a [Get Status](https://github.com/mooltipass/minible/wiki/Mooltipass-Protocol#0x0011-get-status) message "unprompted" when its state changes, such as when entering memory management mode.
    
 ### [](#header-3) High Level HID Packet Structure Overview
 
