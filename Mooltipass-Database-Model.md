@@ -71,7 +71,7 @@ By setting bit 5 to 0 and the "matching" bit one page later to 1, this allows us
 | 260->261 | last child node used addr | out of bounds |
 | 262->263 | reserved (2B) | out of bounds |
 
-**Data Node (528B)**
+**Data Child Node (528B)**
 
 | bytes | description | on the previous mini DB model |
 |:------|:------------|-------------------------------|
@@ -87,7 +87,7 @@ By setting bit 5 to 0 and the "matching" bit one page later to 1, this allows us
 
 Data nodes are used for both data and notes storage. They are just 2 different linked lists (first linked list is for data, second is for notes).
 
-**Child Node (528B)**
+**Credential Child Node (528B)**
 
 | bytes | description |
 |:------|:------------|
