@@ -4,6 +4,15 @@ This page details the database model for the new Mooltipass Mini.
    
 ## [](#header-2) 2 Bytes Long Flags
 
+The two most significant bits of the 2-byte-flags, [14->15], mark which kind of node will follow. 
+
+| value | node type|
+|:------|:---------|
+|0      | parent credential |
+|1      | child credential  |
+|2      | parent data       |
+|3      | child data        | 
+
 **Parent Node**
 
 | bits | description | on the previous mini DB model |
@@ -20,7 +29,7 @@ This page details the database model for the new Mooltipass Mini.
 
 | bits | description | on the previous mini DB model |
 |:-----|:------------|-------------------------------|
-| 15->14 | 0b01 | same |
+| 15->14 | 0b01 cred, 0b11 data | same |
 | 13->13 | not valid bit | same |
 | 12->8 | user ID MSbs (5b) | userID |
 | 7->6 | user ID LSbs (2b) | not used |
