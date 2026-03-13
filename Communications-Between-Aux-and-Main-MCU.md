@@ -4,11 +4,12 @@ While the main role of the auxiliary MCU is to receive/send data packets from/to
 ## [](#header-2) Message Structure and Serial Link Specs 
 The fixed length **560 bytes long** message structure is defined as follows:  
 
-from aux MCU:   
+from aux MCU (two config):   
   
 | byte 0 - 1   | byte 2 - 3        | byte 4 - 555  | byte 556 - 557    | byte 558 - 559      |
 |:-------------|:------------------|:--------------|:------------------|---------------------|
-| Message Type | Payload Length #1 | Payload       | Payload Length #2 | Payload valid flag  |
+| Message Type | Payload Length #1 | Payload       | N/A               | N/A                 |
+| Message Type |              0x00 | Payload       | Payload Length #2 | Payload valid flag  |
 
 from main MCU:  
     
