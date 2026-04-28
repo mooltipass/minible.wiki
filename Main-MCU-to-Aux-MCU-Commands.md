@@ -1,7 +1,9 @@
 ## [](#header-2) Main MCU to Aux MCU Commands    
 All these commands get answers // PAGE TO BE UPDATED (PARTIALLY UPDATED) // 
-    
-| Byte 0-1 | Byte 2-559 | Description |  
+
+Note: byte position is relative to payload.
+
+| Byte 0-1 | Byte 2-551 | Description |  
 |:---------|:-----------|:------------|
 | 0x0001   | DNC        | Aux MCU Sleep |
 | 0x0002   | DNC        | USB Attach |
