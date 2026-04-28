@@ -28,6 +28,8 @@ from main MCU:
 - 0x0007: [Ping Request with Information from Main MCU](ping_with_info_message)  
 - 0x0008: [Keyboard typing message](https://github.com/mooltipass/minible/wiki/Keyboard-Typing-Message)  
 - 0x0009: [FIDO2 messages](https://github.com/mooltipass/minible/wiki/FIDO2-Aux-Main-Messages)
+- 0x000A: RNG Transfert
+- 0x000B: Bluetooth commands
 
 **From Main MCU: Payload Length Field**  
 Total payload length.  
